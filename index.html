@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soumith - Senior DevOps Engineer Resume</title>
+  <style>
+    :root {
+      --text: #1f2937;
+      --muted: #4b5563;
+      --line: #d1d5db;
+      --accent: #1d4ed8;
+      --bg: #f8fafc;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+    .page {
+      max-width: 1100px;
+      margin: 32px auto;
+      padding: 42px 52px;
+      background: var(--card);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      border-radius: 14px;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 34px;
+      letter-spacing: 0.3px;
+    }
+    .role {
+      font-size: 20px;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    h2 {
+      margin: 28px 0 12px;
+      color: var(--accent);
+      font-size: 22px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+    }
+    h3 {
+      margin: 20px 0 4px;
+      font-size: 18px;
+      color: #111827;
+    }
+    .job-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    ul {
+      margin: 8px 0 0 20px;
+      padding: 0;
+    }
+    li { margin-bottom: 6px; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .skill-card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: #f9fafb;
+    }
+    .skill-card strong { color: #111827; }
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; max-width: none; box-shadow: none; border-radius: 0; padding: 28px 36px; }
+      h2 { page-break-after: avoid; }
+      h3, .job-meta { page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Soumith</h1>
+      <div class="role">Senior DevOps Engineer</div>
+      <div class="contact">
+        <span>Email: <a href="mailto:soumith936@gmail.com">soumith936@gmail.com</a></span>
+        <span>Phone: 615-434-3063</span>
+        <span>LinkedIn: Available upon request</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Overview</h2>
+      <ul>
+        <li>Senior DevOps Engineer with 11+ years of experience designing and automating scalable, secure cloud infrastructures across AWS, Azure and GCP. Multi-cloud certified professional with strong expertise in Infrastructure as Code, CI/CD, DevSecOps, Kubernetes and SRE practices.</li>
+        <li>Deep expertise in architecting and managing enterprise-grade environments across AWS, Azure and GCP, delivering scalable, resilient and secure cloud solutions.</li>
+        <li>Advanced proficiency in Infrastructure as Code using Terraform, AWS CloudFormation and ARM Templates, enabling version-controlled, repeatable and policy-driven infrastructure deployments.</li>
+        <li>Extensive experience designing and optimizing CI/CD ecosystems using Jenkins, GitHub Actions, GitLab CI and Azure DevOps to accelerate software delivery with reliability and governance.</li>
+        <li>Comprehensive experience in containerization using Docker and orchestration using Kubernetes, including EKS, AKS and GKE, supporting cloud-native and microservices architectures.</li>
+        <li>Strong DevSecOps background integrating SonarQube, Trivy, Snyk, OWASP ZAP and container scanning tools to enforce continuous security validation across the SDLC.</li>
+        <li>Expertise in designing and implementing Gen AI solutions using AWS Bedrock, GCP Vertex AI, Python, Terraform and CI/CD automation tools to optimize intelligent workflows, deployment pipelines and enterprise cloud operations.</li>
+        <li>Strong experience with observability, centralized logging, cloud networking, secrets management, disaster recovery, high availability and SRE practices.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><strong>Cloud:</strong> AWS, Azure, GCP, Control Tower, Organizations, IAM, VPC, Transit Gateway, Direct Connect</div>
+        <div class="skill-card"><strong>IaC:</strong> Terraform, CloudFormation, ARM Templates, Terragrunt</div>
+        <div class="skill-card"><strong>CI/CD:</strong> Jenkins, GitHub Actions, GitLab CI, Azure DevOps, Argo CD, GitOps</div>
+        <div class="skill-card"><strong>Containers:</strong> Docker, Kubernetes, EKS, AKS, GKE, OpenShift, Helm, Kustomize</div>
+        <div class="skill-card"><strong>Security:</strong> SonarQube, Trivy, Snyk, OWASP ZAP, Checkmarx, Aqua Security, Vault, Secrets Manager, Key Vault</div>
+        <div class="skill-card"><strong>Observability:</strong> Prometheus, Grafana, Datadog, New Relic, CloudWatch, Azure Monitor, Splunk, ELK</div>
+        <div class="skill-card"><strong>Automation:</strong> Python, Bash, PowerShell, Ansible, Chef, Puppet</div>
+        <div class="skill-card"><strong>Databases:</strong> Amazon RDS, Azure SQL Database, Cloud SQL, MySQL, PostgreSQL, MongoDB, DynamoDB</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Work Portfolio</h2>
+
+      <article>
+        <h3>Senior DevOps Engineer - Freedom Mortgage</h3>
+        <div class="job-meta"><span>Boca Raton, FL</span><span>Mar 2022 - Present</span></div>
+        <ul>
+          <li>Spearheaded large-scale cloud transformation initiatives, migrating mission-critical workloads from on-premise environments to AWS and establishing secure landing zones using AWS Control Tower, organizational policies and centralized governance models.</li>
+          <li>Architected multi-account cloud environments using AWS Organizations, IAM and role-based access controls to enforce least-privilege access and compliance standards.</li>
+          <li>Designed reusable Infrastructure as Code frameworks using Terraform, CloudFormation and Terragrunt, including AWS Bedrock resources and Git-based peer-reviewed infrastructure changes.</li>
+          <li>Engineered CI/CD pipelines using Jenkins, GitHub Actions, GitLab CI and Azure DevOps for automated build, test and deployment of applications and AI/ML workflows.</li>
+          <li>Enhanced RCA using AWS Bedrock-assisted diagnostics and improved distributed tracing across microservices with AWS X-Ray and CloudWatch ServiceLens.</li>
+          <li>Containerized legacy and microservices-based applications using Docker and managed scalable orchestration platforms using Kubernetes, EKS and OpenShift.</li>
+          <li>Adopted GitOps practices using Argo CD, Helm and Kustomize, enabling declarative deployments and automated drift detection.</li>
+          <li>Embedded DevSecOps controls into CI/CD workflows using SonarQube, Checkmarx, Trivy and Aqua Security, including security validation for AI services.</li>
+          <li>Established observability frameworks using Prometheus, Grafana, Datadog, New Relic and AWS CloudWatch, building dashboards aligned with SLIs and SLOs.</li>
+          <li>Designed centralized logging pipelines using ELK Stack, Fluentd and CloudWatch Logs for real-time log aggregation, correlation and RCA.</li>
+          <li>Integrated monitoring alerts with PagerDuty, ServiceNow and Slack to improve incident response workflows and reduce detection and resolution time.</li>
+          <li>Engineered secure networking using VPC, Transit Gateway, Route 53, Application Load Balancers and NGINX Ingress Controllers.</li>
+          <li>Designed disaster recovery frameworks using cross-region replication, Terraform-based infrastructure recreation and snapshot orchestration aligned with RTO/RPO objectives.</li>
+          <li>Developed automation scripts in Python, Bash and Shell scripting to integrate cloud APIs, streamline Gen AI service operations and remove manual effort.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Senior DevOps Engineer - State of Minnesota, Department of Health</h3>
+        <div class="job-meta"><span>St. Paul, MN</span><span>Feb 2020 - Apr 2022</span></div>
+        <ul>
+          <li>Led end-to-end migration of infrastructure from GCP to Microsoft Azure, redesigning compute, storage, networking and IAM using Azure best practices.</li>
+          <li>Designed and provisioned Azure infrastructure using Terraform and ARM Templates, integrated with GitHub for version-controlled environment creation.</li>
+          <li>Built CI/CD pipelines using Azure DevOps, Jenkins and GitHub Actions, including Docker image creation, Azure Container Registry storage and AKS deployments.</li>
+          <li>Automated infrastructure provisioning by embedding Terraform execution into CI/CD pipelines.</li>
+          <li>Configured Azure Active Directory, RBAC, Azure Key Vault, private endpoints and network controls to strengthen security posture.</li>
+          <li>Implemented logging and monitoring with Azure Monitor, Log Analytics Workspace and Application Insights.</li>
+          <li>Migrated databases from GCP Cloud SQL to Azure SQL Database with backup, high availability and replication configurations.</li>
+          <li>Designed disaster recovery strategies using Azure Backup and Azure Site Recovery.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>DevOps Engineer - Comerica Bank</h3>
+        <div class="job-meta"><span>Dallas, TX</span><span>Aug 2018 - Jan 2020</span></div>
+        <ul>
+          <li>Architected and managed AWS infrastructure including VPCs, subnets, EC2, S3, RDS and EKS clusters aligned with enterprise standards.</li>
+          <li>Developed Infrastructure as Code using Terraform and AWS CloudFormation with GitHub-based version control and peer reviews.</li>
+          <li>Engineered CI/CD pipelines using AWS CodePipeline, CodeBuild and GitHub Actions for build, test, artifact management and deployment workflows.</li>
+          <li>Built Docker workflows, pushed images to Amazon ECR and deployed applications to Amazon EKS using Helm charts.</li>
+          <li>Implemented EKS deployment strategies including rolling updates, readiness and liveness probes and autoscaling.</li>
+          <li>Integrated AWS Secrets Manager, Systems Manager Parameter Store, SonarQube, Trivy and AWS-native security services into application delivery processes.</li>
+          <li>Built observability using CloudWatch, CloudWatch Logs, AWS X-Ray and OpenSearch with alerting through CloudWatch Alarms and SNS.</li>
+          <li>Designed disaster recovery and business continuity using AWS Backup, cross-region replication and IaC-based recovery.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>DevOps Engineer - AT&amp;T</h3>
+        <div class="job-meta"><span>Dallas, TX</span><span>Oct 2016 - Jul 2018</span></div>
+        <ul>
+          <li>Managed Microsoft Azure infrastructure including Virtual Machines, Azure Blob Storage, Azure SQL Database, Virtual Networks and Azure Active Directory.</li>
+          <li>Implemented Infrastructure as Code using Terraform and ARM Templates, maintained in GitHub for peer-reviewed deployments.</li>
+          <li>Designed CI/CD pipelines using Azure DevOps Pipelines, GitHub Actions and Jenkins with source control triggers.</li>
+          <li>Built Docker images, ran SonarQube analysis, pushed images to Azure Container Registry and deployed applications to AKS and Virtual Machines.</li>
+          <li>Automated AKS deployments using rolling and blue-green strategies, readiness and liveness probes and Azure Application Gateway traffic routing.</li>
+          <li>Integrated Azure Key Vault, SonarQube, Trivy, Azure Monitor, Log Analytics Workspace and ELK Stack into delivery and operations workflows.</li>
+          <li>Developed automation scripts using Python and Bash with Azure SDKs to manage deployments and validate infrastructure.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Linux Administrator - Etsy</h3>
+        <div class="job-meta"><span>Brooklyn, NY</span><span>Mar 2014 - Sep 2016</span></div>
+        <ul>
+          <li>Installed, configured and maintained Linux servers including Red Hat Enterprise Linux, CentOS and Ubuntu across development, testing and production environments.</li>
+          <li>Monitored performance using top, htop, vmstat, iostat and netstat to identify and resolve system bottlenecks.</li>
+          <li>Performed patching and updates using YUM, DNF and APT, applying security hardening guidelines to maintain compliance.</li>
+          <li>Configured Apache, Nginx and SSH to ensure stable and secure server operations.</li>
+          <li>Automated administration tasks using Bash scripting and managed file systems, LVM, backups, cron jobs and log rotation.</li>
+          <li>Troubleshot system and application issues by analyzing /var/log files and using journalctl to restore services.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Certified Achievements</h2>
+      <ul>
+        <li>AWS Certified AI Practitioner Foundational</li>
+        <li>AWS Certified DevOps Engineer Professional</li>
+        <li>Microsoft Certified: Azure DevOps Engineer Expert</li>
+        <li>Google Cloud Certified Cloud DevOps Engineer</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
